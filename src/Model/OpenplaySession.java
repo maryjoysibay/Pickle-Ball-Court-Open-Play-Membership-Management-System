@@ -87,3 +87,11 @@ public class OpenplaySession {
         return String.join("|", sessionId, title, courtId, dateTime, skillBracket,
             String.valueOf(maxPlayers), String.valueOf(currentPlayers), String.valueOf(dropInFee));
     }
+    public static OpenplaySession fromCsv(String line) {
+        String[] parts = line.split("\\|");
+        if (parts.length < 8) return null;
+        return new OpenplaySession(
+            parts[0], parts[1], parts[2], parts[3], parts[4],
+            Integer.parseInt(parts[5]), Integer.parseInt(parts[6]), Double.parseDouble(parts[7])
+        );
+    }
