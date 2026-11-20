@@ -67,3 +67,9 @@ public class Payment {
         if (parts.length < 6) return null;
         return new Payment(parts[0], parts[1], Double.parseDouble(parts[2]), parts[3], parts[4], parts[5]);
     }
+    @Override
+    public String toString() {
+        return String.format("[%s] Member: %s | $%.2f (%s) on %s - %s",
+            paymentId, memberId, amount, paymentMethod, paymentDate, description);
+    }
+}
