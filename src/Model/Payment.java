@@ -47,3 +47,14 @@ public class Payment {
     public String getPaymentDate() {
         return paymentDate;
     }
+    public void setPaymentDate(String paymentDate) {
+        this.paymentDate = paymentDate;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public void setDescription(String description) {
+        this.description = description;
+    }
