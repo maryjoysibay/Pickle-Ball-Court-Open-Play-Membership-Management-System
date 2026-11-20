@@ -51,3 +51,20 @@ public class Booking {
     public void setBookingDate(String bookingDate) {
         this.bookingDate = bookingDate;
     }
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public String toCsv() {
+        return String.join("|", bookingId, memberId, sessionId, courtId, bookingDate, status);
+    }
+
+    public static Booking fromCsv(String line) {
+        String[] parts = line.split("\\|");
+        if (parts.length < 6) return null;
+        return new Booking(parts[0], parts[1], parts[2], parts[3], parts[4], parts[5]);
+    }
