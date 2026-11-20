@@ -29,3 +29,10 @@ public class Payment {
     public void setMemberId(String memberId) {
         this.memberId = memberId;
     }
+    public double getAmount() {
+        return amount;
+    }
+
+    public void setAmount(double amount) {
+        this.amount = amount;
+    }
