@@ -43,3 +43,10 @@ public class Member {
     public String getSkillLevel() {
         return skillLevel;
     }
+    public void setSkillLevel(String skillLevel) {
+        this.skillLevel = skillLevel;
+    }
+
+    public Membership getMembership() {
+        return membership;
+    }
