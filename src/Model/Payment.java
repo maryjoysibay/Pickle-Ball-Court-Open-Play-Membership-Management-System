@@ -22,3 +22,10 @@ public class Payment {
     public void setPaymentId(String paymentId) {
         this.paymentId = paymentId;
     }
+    public String getMemberId() {
+        return memberId;
+    }
+
+    public void setMemberId(String memberId) {
+        this.memberId = memberId;
+    }
