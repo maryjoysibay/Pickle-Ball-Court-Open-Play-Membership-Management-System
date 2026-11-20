@@ -36,3 +36,18 @@ public class Booking {
     public void setSessionId(String sessionId) {
         this.sessionId = sessionId;
     }
+    public String getCourtId() {
+        return courtId;
+    }
+
+    public void setCourtId(String courtId) {
+        this.courtId = courtId;
+    }
+
+    public String getBookingDate() {
+        return bookingDate;
+    }
+
+    public void setBookingDate(String bookingDate) {
+        this.bookingDate = bookingDate;
+    }
