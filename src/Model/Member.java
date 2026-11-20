@@ -53,3 +53,13 @@ public class Member {
     public void setMembership(Membership membership) {
         this.membership = membership;
     }
+    public String toCsv() {
+        String memId = (membership != null) ? membership.getMembershipId() : "NONE";
+        String plan = (membership != null) ? membership.getPlanName() : "None";
+        double fee = (membership != null) ? membership.getMonthlyFee() : 0.0;
+        int credits = (membership != null) ? membership.getOpenPlayCredits() : 0;
+        boolean active = (membership != null) && membership.isActive();
+
+        return String.join("|", memberId, fullName, email, phone, skillLevel,
+            memId, plan, String.valueOf(fee), String.valueOf(credits), String.valueOf(active));
+    }
