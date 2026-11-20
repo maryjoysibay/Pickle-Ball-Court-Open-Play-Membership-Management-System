@@ -52,3 +52,12 @@ public class MemberController {
         fileHandler.saveMembers(members);
         return true;
     }
+    public void recordPayment(String memberId, double amount, String method, String description) {
+        String payId = "PAY-" + (payments.size() + 101);
+        payments.add(new Payment(payId, memberId, amount, method, LocalDate.now().toString(), description));
+        fileHandler.savePayments(payments);
+    }
+
+    public void saveChanges() {
+        fileHandler.saveMembers(members);
+    }
