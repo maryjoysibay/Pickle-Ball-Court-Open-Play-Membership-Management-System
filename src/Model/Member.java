@@ -14,3 +14,6 @@ public class Member {
         this.skillLevel = skillLevel;
         this.membership = membership;
     }
+    public String getMemberId() {
+        return memberId;
+    }
