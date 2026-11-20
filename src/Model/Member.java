@@ -72,3 +72,12 @@ public class Member {
                 Integer.parseInt(parts[8]), Boolean.parseBoolean(parts[9]));
         return new Member(parts[0], parts[1], parts[2], parts[3], parts[4], mem);
     }
+    @Override
+    public String toString() {
+        String memInfo = (membership != null)
+            ? membership.getPlanName() + " (" + membership.getOpenPlayCredits() + " credits)"
+            : "No Membership";
+        return String.format("[%s] %s | Level: %s | %s | %s",
+            memberId, fullName, skillLevel, email, memInfo);
+    }
+}
