@@ -34,3 +34,11 @@ public class FileHandler {
     public void saveMembers(List<Member> members) {
         writeLines(MEMBERS_FILE, members.stream().map(Member::toCsv).toList());
     }
+    public List<Member> loadMembers() {
+        List<Member> list = new ArrayList<>();
+        for (String line : readLines(MEMBERS_FILE)) {
+            Member m = Member.fromCsv(line);
+            if (m != null) list.add(m);
+        }
+        return list;
+    }
