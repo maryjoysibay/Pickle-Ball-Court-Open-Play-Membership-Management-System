@@ -31,3 +31,6 @@ public class FileHandler {
         }
         return list;
     }
+    public void saveMembers(List<Member> members) {
+        writeLines(MEMBERS_FILE, members.stream().map(Member::toCsv).toList());
+    }
