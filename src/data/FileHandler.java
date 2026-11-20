@@ -79,3 +79,13 @@ public class FileHandler {
         }
         return list;
     }
+    private void writeLines(String filePath, List<String> lines) {
+        try (BufferedWriter writer = new BufferedWriter(new FileWriter(filePath))) {
+            for (String line : lines) {
+                writer.write(line);
+                writer.newLine();
+            }
+        } catch (IOException e) {
+            System.err.println("Error saving to " + filePath + ": " + e.getMessage());
+        }
+    }
