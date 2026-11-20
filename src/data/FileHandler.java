@@ -42,3 +42,14 @@ public class FileHandler {
         }
         return list;
     }
+    public void saveSessions(List<OpenplaySession> sessions) {
+        writeLines(SESSIONS_FILE, sessions.stream().map(OpenplaySession::toCsv).toList());
+    }
+
+    public List<OpenplaySession> loadSessions() {
+        List<OpenplaySession> list = new ArrayList<>();
+        for (String line : readLines(SESSIONS_FILE)) {
+            OpenplaySession s = OpenplaySession.fromCsv(line);
+            if (s != null) list.add(s);
+        }
+        return list;
