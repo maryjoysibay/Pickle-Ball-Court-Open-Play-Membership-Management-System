@@ -15,3 +15,10 @@ public class Booking {
         this.bookingDate = bookingDate;
         this.status = status;
     }
+    public String getBookingId() {
+        return bookingId;
+    }
+
+    public void setBookingId(String bookingId) {
+        this.bookingId = bookingId;
+    }
