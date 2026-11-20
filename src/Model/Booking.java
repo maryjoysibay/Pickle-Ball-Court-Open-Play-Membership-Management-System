@@ -7,3 +7,11 @@ public class Booking {
     private String courtId;
     private String bookingDate;
     private String status;
+    public Booking(String bookingId, String memberId, String sessionId, String courtId, String bookingDate, String status) {
+        this.bookingId = bookingId;
+        this.memberId = memberId;
+        this.sessionId = sessionId;
+        this.courtId = courtId;
+        this.bookingDate = bookingDate;
+        this.status = status;
+    }
