@@ -1,0 +1,16 @@
+public class Member {
+    private String memberId;
+    private String fullName;
+    private String email;
+    private String phone;
+    private String skillLevel; // Beginner, Intermediate, Advanced
+    private Membership membership;
+
+    public Member(String memberId, String fullName, String email, String phone, String skillLevel, Membership membership) {
+        this.memberId = memberId;
+        this.fullName = fullName;
+        this.email = email;
+        this.phone = phone;
+        this.skillLevel = skillLevel;
+        this.membership = membership;
+    }
