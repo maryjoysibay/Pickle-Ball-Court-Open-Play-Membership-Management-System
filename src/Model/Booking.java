@@ -29,3 +29,10 @@ public class Booking {
     public void setMemberId(String memberId) {
         this.memberId = memberId;
     }
+    public String getSessionId() {
+        return sessionId;
+    }
+
+    public void setSessionId(String sessionId) {
+        this.sessionId = sessionId;
+    }
