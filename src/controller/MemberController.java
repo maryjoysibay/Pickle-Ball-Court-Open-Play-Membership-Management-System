@@ -61,3 +61,11 @@ public class MemberController {
     public void saveChanges() {
         fileHandler.saveMembers(members);
     }
+    public List<Member> getAllMembers() {
+        return new ArrayList<>(members);
+    }
+
+    public List<Payment> getAllPayments() {
+        return new ArrayList<>(payments);
+    }
+}
