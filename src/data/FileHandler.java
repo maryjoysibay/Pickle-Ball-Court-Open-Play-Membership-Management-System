@@ -66,3 +66,16 @@ public class FileHandler {
         }
         return list;
     }
+
+    public void savePayments(List<Payment> payments) {
+        writeLines(PAYMENTS_FILE, payments.stream().map(Payment::toCsv).toList());
+    }
+
+    public List<Payment> loadPayments() {
+        List<Payment> list = new ArrayList<>();
+        for (String line : readLines(PAYMENTS_FILE)) {
+            Payment p = Payment.fromCsv(line);
+            if (p != null) list.add(p);
+        }
+        return list;
+    }
