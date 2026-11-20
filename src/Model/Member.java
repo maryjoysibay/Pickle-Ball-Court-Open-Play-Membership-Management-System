@@ -63,3 +63,12 @@ public class Member {
         return String.join("|", memberId, fullName, email, phone, skillLevel,
             memId, plan, String.valueOf(fee), String.valueOf(credits), String.valueOf(active));
     }
+    public static Member fromCsv(String line) {
+        String[] parts = line.split("\\|");
+        if (parts.length < 10) return null;
+        Membership mem = "NONE".equals(parts[5])
+            ? null
+            : new Membership(parts[5], parts[6], Double.parseDouble(parts[7]),
+                Integer.parseInt(parts[8]), Boolean.parseBoolean(parts[9]));
+        return new Member(parts[0], parts[1], parts[2], parts[3], parts[4], mem);
+    }
