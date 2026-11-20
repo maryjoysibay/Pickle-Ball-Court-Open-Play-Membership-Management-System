@@ -89,3 +89,14 @@ public class FileHandler {
             System.err.println("Error saving to " + filePath + ": " + e.getMessage());
         }
     }
+    private List<String> readLines(String filePath) {
+        List<String> lines = new ArrayList<>();
+        File file = new File(filePath);
+        if (!file.exists()) return lines;
+
+        try (BufferedReader reader = new BufferedReader(new FileReader(file))) {
+            String line;
+            while ((line = reader.readLine()) != null) {
+                if (!line.trim().isEmpty()) {
+                    lines.add(line.trim());
+                }
