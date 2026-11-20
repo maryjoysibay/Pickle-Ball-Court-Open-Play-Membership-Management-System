@@ -100,3 +100,10 @@ public class FileHandler {
                 if (!line.trim().isEmpty()) {
                     lines.add(line.trim());
                 }
+                }
+        } catch (IOException e) {
+            System.err.println("Error reading from " + filePath + ": " + e.getMessage());
+        }
+        return lines;
+    }
+}
