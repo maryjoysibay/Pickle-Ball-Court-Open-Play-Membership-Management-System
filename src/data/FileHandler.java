@@ -19,3 +19,15 @@ public class FileHandler {
             dir.mkdirs();
         }
     }
+    public void saveCourts(List<Court> courts) {
+        writeLines(COURTS_FILE, courts.stream().map(Court::toCsv).toList());
+    }
+
+    public List<Court> loadCourts() {
+        List<Court> list = new ArrayList<>();
+        for (String line : readLines(COURTS_FILE)) {
+            Court c = Court.fromCsv(line);
+            if (c != null) list.add(c);
+        }
+        return list;
+    }
