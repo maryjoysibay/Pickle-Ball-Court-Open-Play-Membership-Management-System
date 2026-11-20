@@ -28,3 +28,10 @@ public class OpenplaySession {
     public void setSessionId(String sessionId) {
         this.sessionId = sessionId;
     }
+    public String getTitle() {
+        return title;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
