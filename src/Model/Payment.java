@@ -15,3 +15,10 @@ public class Payment {
         this.paymentDate = paymentDate;
         this.description = description;
     }
+    public String getPaymentId() {
+        return paymentId;
+    }
+
+    public void setPaymentId(String paymentId) {
+        this.paymentId = paymentId;
+    }
