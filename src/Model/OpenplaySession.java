@@ -79,3 +79,11 @@ public class OpenplaySession {
     public void setDropInFee(double dropInFee) {
         this.dropInFee = dropInFee;
     }
+    public boolean hasSpotsAvailable() {
+        return currentPlayers < maxPlayers;
+    }
+
+    public String toCsv() {
+        return String.join("|", sessionId, title, courtId, dateTime, skillBracket,
+            String.valueOf(maxPlayers), String.valueOf(currentPlayers), String.valueOf(dropInFee));
+    }
