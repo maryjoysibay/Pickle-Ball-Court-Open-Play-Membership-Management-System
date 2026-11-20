@@ -95,3 +95,9 @@ public class OpenplaySession {
             Integer.parseInt(parts[5]), Integer.parseInt(parts[6]), Double.parseDouble(parts[7])
         );
     }
+    @Override
+    public String toString() {
+        return String.format("[%s] %s | Court: %s | %s | %s | Spots: %d/%d | Fee: $%.2f",
+            sessionId, title, courtId, dateTime, skillBracket, currentPlayers, maxPlayers, dropInFee);
+    }
+}
