@@ -46,3 +46,14 @@ public class OpenplaySession {
     public String getDateTime() {
         return dateTime;
     }
+    public void setDateTime(String dateTime) {
+        this.dateTime = dateTime;
+    }
+
+    public String getSkillBracket() {
+        return skillBracket;
+    }
+
+    public void setSkillBracket(String skillBracket) {
+        this.skillBracket = skillBracket;
+    }
