@@ -57,3 +57,25 @@ public class OpenplaySession {
     public void setSkillBracket(String skillBracket) {
         this.skillBracket = skillBracket;
     }
+    public int getMaxPlayers() {
+        return maxPlayers;
+    }
+
+    public void setMaxPlayers(int maxPlayers) {
+        this.maxPlayers = maxPlayers;
+    }
+
+    public int getCurrentPlayers() {
+        return currentPlayers;
+    }
+    public void setCurrentPlayers(int currentPlayers) {
+        this.currentPlayers = currentPlayers;
+    }
+
+    public double getDropInFee() {
+        return dropInFee;
+    }
+
+    public void setDropInFee(double dropInFee) {
+        this.dropInFee = dropInFee;
+    }
