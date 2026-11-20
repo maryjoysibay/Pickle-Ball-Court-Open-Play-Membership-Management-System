@@ -22,3 +22,10 @@ public class Booking {
     public void setBookingId(String bookingId) {
         this.bookingId = bookingId;
     }
+    public String getMemberId() {
+        return memberId;
+    }
+
+    public void setMemberId(String memberId) {
+        this.memberId = memberId;
+    }
