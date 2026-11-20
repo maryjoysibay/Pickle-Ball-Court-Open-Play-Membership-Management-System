@@ -21,3 +21,10 @@ public class OpenplaySession {
         this.currentPlayers = currentPlayers;
         this.dropInFee = dropInFee;
     }
+    public String getSessionId() {
+        return sessionId;
+    }
+
+    public void setSessionId(String sessionId) {
+        this.sessionId = sessionId;
+    }
