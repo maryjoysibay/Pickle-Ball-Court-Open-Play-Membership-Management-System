@@ -9,3 +9,15 @@ public class OpenplaySession {
     private int maxPlayers;
     private int currentPlayers;
     private double dropInFee;
+
+    public OpenplaySession(String sessionId, String title, String courtId, String dateTime,
+                           String skillBracket, int maxPlayers, int currentPlayers, double dropInFee) {
+        this.sessionId = sessionId;
+        this.title = title;
+        this.courtId = courtId;
+        this.dateTime = dateTime;
+        this.skillBracket = skillBracket;
+        this.maxPlayers = maxPlayers;
+        this.currentPlayers = currentPlayers;
+        this.dropInFee = dropInFee;
+    }
