@@ -53,3 +53,16 @@ public class FileHandler {
             if (s != null) list.add(s);
         }
         return list;
+
+        public void saveBookings(List<Booking> bookings) {
+        writeLines(BOOKINGS_FILE, bookings.stream().map(Booking::toCsv).toList());
+    }
+
+    public List<Booking> loadBookings() {
+        List<Booking> list = new ArrayList<>();
+        for (String line : readLines(BOOKINGS_FILE)) {
+            Booking b = Booking.fromCsv(line);
+            if (b != null) list.add(b);
+        }
+        return list;
+    }
