@@ -35,3 +35,14 @@ public class OpenplaySession {
     public void setTitle(String title) {
         this.title = title;
     }
+    public String getCourtId() {
+        return courtId;
+    }
+
+    public void setCourtId(String courtId) {
+        this.courtId = courtId;
+    }
+
+    public String getDateTime() {
+        return dateTime;
+    }
