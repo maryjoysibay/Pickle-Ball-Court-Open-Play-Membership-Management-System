@@ -18,3 +18,20 @@ public class MemberController {
         this.members = new ArrayList<>(fileHandler.loadMembers());
         this.payments = new ArrayList<>(fileHandler.loadPayments());
     }
+    public Member registerMember(String memberId, String fullName, String email, String phone,
+                                 String skillLevel, Membership membership, String paymentMethod) {
+        Member member = new Member(memberId, fullName, email, phone, skillLevel, membership);
+        members.add(member);
+        fileHandler.saveMembers(members);
+
+        if (membership != null && membership.getMonthlyFee() > 0) {
+            String payId = "PAY-" + (payments.size() + 101);
+            Payment payment = new Payment(
+                payId, memberId, membership.getMonthlyFee(), paymentMethod,
+                LocalDate.now().toString(), "Membership: " + membership.getPlanName()
+            );
+            payments.add(payment);
+            fileHandler.savePayments(payments);
+        }
+        return member;
+    }
