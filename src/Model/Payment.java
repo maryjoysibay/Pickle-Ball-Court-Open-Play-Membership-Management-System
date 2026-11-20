@@ -7,3 +7,11 @@ public class Payment {
     private String paymentMethod; // CASH, CARD, CREDIT
     private String paymentDate;
     private String description;
+    public Payment(String paymentId, String memberId, double amount, String paymentMethod, String paymentDate, String description) {
+        this.paymentId = paymentId;
+        this.memberId = memberId;
+        this.amount = amount;
+        this.paymentMethod = paymentMethod;
+        this.paymentDate = paymentDate;
+        this.description = description;
+    }
