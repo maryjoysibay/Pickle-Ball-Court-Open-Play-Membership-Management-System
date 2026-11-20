@@ -48,4 +48,11 @@ public class Member {
                contactNumber + "," + email;
     }
 
+    @Override
+    public String toString() {
+        return "Member ID: " + memberId +
+               "\nName: " + name +
+               "\nContact: " + contactNumber +
+               "\nEmail: " + email;
+    }
 }
