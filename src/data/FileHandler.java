@@ -12,3 +12,10 @@ public class FileHandler {
     private static final String SESSIONS_FILE = DATA_DIR + "/sessions.txt";
     private static final String BOOKINGS_FILE = DATA_DIR + "/bookings.txt";
     private static final String PAYMENTS_FILE = DATA_DIR + "/payments.txt";
+
+    public FileHandler() {
+        File dir = new File(DATA_DIR);
+        if (!dir.exists()) {
+            dir.mkdirs();
+        }
+    }
