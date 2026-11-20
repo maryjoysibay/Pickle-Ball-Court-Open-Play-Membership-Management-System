@@ -50,3 +50,6 @@ public class Member {
     public Membership getMembership() {
         return membership;
     }
+    public void setMembership(Membership membership) {
+        this.membership = membership;
+    }
