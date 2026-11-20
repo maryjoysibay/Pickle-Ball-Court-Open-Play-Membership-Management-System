@@ -43,3 +43,12 @@ public class MemberController {
         }
         return null;
     }
+    public boolean addCredits(String memberId, int creditsToAdd) {
+        Member m = findMemberById(memberId);
+        if (m == null || m.getMembership() == null) return false;
+        Membership mem = m.getMembership();
+        mem.setOpenPlayCredits(mem.getOpenPlayCredits() + creditsToAdd);
+        mem.setActive(true);
+        fileHandler.saveMembers(members);
+        return true;
+    }
