@@ -68,3 +68,9 @@ public class Booking {
         if (parts.length < 6) return null;
         return new Booking(parts[0], parts[1], parts[2], parts[3], parts[4], parts[5]);
     }
+    @Override
+    public String toString() {
+        return String.format("[%s] Member: %s | Session: %s | Court: %s | Date: %s | %s",
+            bookingId, memberId, sessionId, courtId, bookingDate, status);
+    }
+}
