@@ -28,3 +28,24 @@ public class CourtController {
         courts.add(court);
         fileHandler.saveCourts(courts);
     }
+    public Court findCourtById(String courtId) {
+        for (Court c : courts) {
+            if (c.getCourtId().equalsIgnoreCase(courtId)) {
+                return c;
+            }
+        }
+        return null;
+    }
+
+    public boolean toggleCourtAvailability(String courtId) {
+        Court court = findCourtById(courtId);
+        if (court == null) return false;
+        court.setAvailable(!court.isAvailable());
+        fileHandler.saveCourts(courts);
+        return true;
+    }
+
+    public List<Court> getAllCourts() {
+        return new ArrayList<>(courts);
+    }
+}
