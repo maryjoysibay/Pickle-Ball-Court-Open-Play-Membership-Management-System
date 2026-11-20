@@ -58,3 +58,12 @@ public class Payment {
     public void setDescription(String description) {
         this.description = description;
     }
+    public String toCsv() {
+        return String.join("|", paymentId, memberId, String.valueOf(amount), paymentMethod, paymentDate, description);
+    }
+
+    public static Payment fromCsv(String line) {
+        String[] parts = line.split("\\|");
+        if (parts.length < 6) return null;
+        return new Payment(parts[0], parts[1], Double.parseDouble(parts[2]), parts[3], parts[4], parts[5]);
+    }
