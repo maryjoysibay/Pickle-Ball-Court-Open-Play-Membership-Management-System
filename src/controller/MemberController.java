@@ -35,3 +35,11 @@ public class MemberController {
         }
         return member;
     }
+    public Member findMemberById(String memberId) {
+        for (Member m : members) {
+            if (m.getMemberId().equalsIgnoreCase(memberId)) {
+                return m;
+            }
+        }
+        return null;
+    }
